@@ -7,7 +7,7 @@ app.get('/', (req, res) => {
 });
 app.get('/greet', (req, res) => {
   const name = req.query.name || 'Guest';
-  res.send(`Hello, ${name}! 👋`);
+  res.send(`Hello, ${name}!`);
 });
 app.post('/say', (req, res) => {
   const { message } = req.body;
